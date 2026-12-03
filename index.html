@@ -114,6 +114,24 @@ footer{background:#050f26;color:#8d9ab8;font-size:13px;padding:26px 0}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .flutua{position:fixed;right:18px;bottom:18px;z-index:20;width:62px;height:62px;border-radius:50%;background:var(--verde);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
 .flutua svg{width:32px;height:32px;fill:#fff}
+/* popup cotação */
+.modal{position:fixed;inset:0;z-index:50;background:rgba(5,15,38,.7);display:none;align-items:center;justify-content:center;padding:16px}
+.modal.on{display:flex}
+.caixa{background:#fff;border-radius:16px;max-width:460px;width:100%;max-height:94vh;overflow:auto;padding:28px;position:relative;box-shadow:0 30px 80px rgba(0,0,0,.4)}
+.caixa h3{font-size:22px;line-height:1.2;margin-bottom:4px}
+.caixa .sub{color:var(--cinza);font-size:14px;margin-bottom:18px}
+.fechar{position:absolute;top:12px;right:14px;border:0;background:none;font-size:28px;line-height:1;color:var(--cinza);cursor:pointer}
+.campo{margin-bottom:14px}
+.campo label{display:block;font-size:13px;font-weight:600;margin-bottom:5px}
+.campo input,.campo select{width:100%;font:inherit;font-size:15px;padding:12px;border:1px solid var(--borda);border-radius:8px;background:#fff}
+.campo input:focus,.campo select:focus{outline:2px solid var(--azul);border-color:transparent}
+.opcoes{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.opcoes label{display:flex;align-items:center;gap:8px;border:1px solid var(--borda);border-radius:8px;padding:10px;font-weight:500;font-size:14px;cursor:pointer;margin:0}
+.opcoes input{width:auto}
+.opcoes label:has(input:checked){border-color:var(--azul);background:var(--azul-claro)}
+.erro{color:#c62828;font-size:13px;margin-bottom:10px;display:none}
+.caixa .btn{width:100%;justify-content:center;border:0;cursor:pointer;font-family:inherit}
+.caixa .priv{font-size:12px;color:var(--cinza);text-align:center;margin-top:10px}
 @media(max-width:900px){
  section{padding:56px 0}
  .faixa .wrap{grid-template-columns:repeat(2,1fr)}
@@ -314,11 +332,71 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 
 <a class="flutua js-wa" href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
 
+<div class="modal" id="cotacao" role="dialog" aria-modal="true" aria-labelledby="cot-t">
+  <form class="caixa" id="cot-form" novalidate>
+    <button type="button" class="fechar" aria-label="Fechar">×</button>
+    <h3 id="cot-t">Faça sua cotação</h3>
+    <p class="sub">Responda 5 perguntas rápidas. Você continua a conversa no WhatsApp com um especialista.</p>
+    <div class="campo"><label for="c-nome">Seu nome *</label><input id="c-nome" name="nome" autocomplete="name" required></div>
+    <div class="campo"><label for="c-emp">Empresa</label><input id="c-emp" name="empresa" autocomplete="organization"></div>
+    <div class="campo"><label for="c-cid">Cidade / UF da instalação *</label><input id="c-cid" name="cidade" placeholder="Ex.: Passo Fundo / RS" required></div>
+    <div class="campo"><label for="c-op">Tipo de operação *</label>
+      <select id="c-op" name="operacao" required>
+        <option value="">Selecione</option>
+        <option>Grãos / cooperativa / cerealista</option>
+        <option>Indústria</option>
+        <option>Logística / transportadora</option>
+        <option>Mineração / extração</option>
+        <option>Frigorífico</option>
+        <option>Aterro / resíduos</option>
+        <option>Obra / operação temporária</option>
+        <option>Outro</option>
+      </select></div>
+    <div class="campo"><label>Etapa *</label>
+      <div class="opcoes">
+        <label><input type="radio" name="etapa" value="Nova instalação" required> Nova instalação</label>
+        <label><input type="radio" name="etapa" value="Substituição"> Substituir balança</label>
+      </div></div>
+    <div class="campo"><label for="c-prazo">Quando pretende instalar?</label>
+      <select id="c-prazo" name="prazo">
+        <option value="">Selecione</option>
+        <option>Até 3 meses</option>
+        <option>3 a 6 meses</option>
+        <option>Mais de 6 meses</option>
+        <option>Ainda estou pesquisando</option>
+      </select></div>
+    <p class="erro" id="cot-erro">Preencha os campos com *.</p>
+    <button type="submit" class="btn"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Enviar pelo WhatsApp</button>
+    <p class="priv">Seus dados são usados só para responder sua cotação.</p>
+  </form>
+</div>
+
 <script>
 // PENDENTE: confirmar número de vendas
 var WA='5551985719230';
-var msg='Olá! Vim pelo site e quero uma cotação de balança rodoviária.\nTipo de operação (grãos, indústria, logística, mineração...):\nNova instalação ou substituição:\nCidade/UF:';
-document.querySelectorAll('.js-wa').forEach(function(a){a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);a.target='_blank';a.rel='noopener'});
+var modal=document.getElementById('cotacao'),form=document.getElementById('cot-form'),erro=document.getElementById('cot-erro');
+function abrir(e){e.preventDefault();modal.classList.add('on');document.body.style.overflow='hidden';setTimeout(function(){form.nome.focus()},50);if(window.gtag)gtag('event','abrir_cotacao');}
+function fechar(){modal.classList.remove('on');document.body.style.overflow='';}
+document.querySelectorAll('.js-wa').forEach(function(a){a.href='#cotacao';a.addEventListener('click',abrir)});
+modal.querySelector('.fechar').onclick=fechar;
+modal.addEventListener('click',function(e){if(e.target===modal)fechar()});
+document.addEventListener('keydown',function(e){if(e.key==='Escape')fechar()});
+form.addEventListener('submit',function(e){
+  e.preventDefault();
+  var f=form,etapa=f.querySelector('input[name=etapa]:checked');
+  if(!f.nome.value.trim()||!f.cidade.value.trim()||!f.operacao.value||!etapa){erro.style.display='block';return;}
+  erro.style.display='none';
+  var linhas=['Olá! Vim pelo site e quero uma cotação de balança rodoviária.','',
+    '*Nome:* '+f.nome.value.trim(),
+    f.empresa.value.trim()?'*Empresa:* '+f.empresa.value.trim():null,
+    '*Cidade/UF:* '+f.cidade.value.trim(),
+    '*Operação:* '+f.operacao.value,
+    '*Etapa:* '+etapa.value,
+    f.prazo.value?'*Prazo:* '+f.prazo.value:null].filter(function(x){return x!==null});
+  if(window.gtag)gtag('event','generate_lead',{operacao:f.operacao.value,etapa:etapa.value});
+  window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(linhas.join('\n')),'_blank','noopener');
+  fechar();
+});
 </script>
 </body>
 </html>
