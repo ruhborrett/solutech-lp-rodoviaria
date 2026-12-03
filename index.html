@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balança Rodoviária Direto da Fábrica | Solutech Balanças</title>
+<meta name="description" content="Balança rodoviária direto da fábrica, chave na mão: projeto, instalação, calibração e software incluído. 12 anos de garantia na estrutura. Faça sua cotação com análise técnica.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--azul:#0b3a8c;--azul-esc:#071f4d;--azul-claro:#e8eefb;--amarelo:#ffd400;--verde:#25d366;--texto:#1c2333;--cinza:#5b6478;--borda:#dfe4ee}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,system-ui,sans-serif;color:var(--texto);line-height:1.55;background:#fff}
+img,video{max-width:100%;display:block}
+a{color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+section{padding:72px 0}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--azul)}
+h1{font-size:clamp(32px,5vw,54px);line-height:1.08;font-weight:800;letter-spacing:-.02em}
+h2{font-size:clamp(26px,3.4vw,38px);line-height:1.15;font-weight:800;letter-spacing:-.015em;margin:8px 0 14px}
+.lead{font-size:18px;color:var(--cinza);max-width:640px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--verde);color:#fff;font-weight:700;font-size:17px;padding:16px 28px;border-radius:10px;text-decoration:none;box-shadow:0 6px 20px rgba(37,211,102,.35);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn svg{width:22px;height:22px;fill:#fff}
+.btn.sec{background:transparent;color:inherit;box-shadow:none;border:2px solid currentColor}
+/* topo */
+header{position:absolute;top:0;left:0;right:0;z-index:5;padding:18px 0}
+header .wrap{display:flex;justify-content:space-between;align-items:center}
+.logo{font-weight:800;font-size:24px;color:#fff;letter-spacing:-.02em}
+.logo span{font-style:italic}
+.logo small{display:block;font-size:9px;letter-spacing:.14em;font-weight:600;opacity:.8}
+.tel{color:#fff;text-decoration:none;font-weight:600;font-size:15px}
+.hero{position:relative;min-height:92vh;display:flex;align-items:center;color:#fff;padding:120px 0 80px;background:var(--azul-esc)}
+.hero:before{content:"";position:absolute;inset:0;background:url(assets/hero.jpg) center 60%/cover}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(7,31,77,.95) 0%,rgba(7,31,77,.8) 45%,rgba(7,31,77,.15) 100%)}
+.hero .wrap{position:relative;z-index:2;width:100%}
+.hero .kicker{color:var(--amarelo)}
+.hero h1{max-width:640px;margin:14px 0 18px}
+.hero h1 em{font-style:normal;color:var(--amarelo)}
+.hero .lead{color:#d6e0f5}
+.hero ul{list-style:none;margin:24px 0 32px;display:grid;gap:10px}
+.hero li{display:flex;gap:10px;font-weight:500}
+.hero li:before{content:"✓";color:var(--amarelo);font-weight:800}
+.hero .nota{margin-top:14px;font-size:14px;color:#b9c6e3}
+/* faixa */
+.faixa{background:var(--azul);color:#fff;padding:34px 0}
+.faixa .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:24px}
+.faixa b{display:block;font-size:28px;font-weight:800;color:var(--amarelo);line-height:1.1}
+.faixa span{font-size:14px;color:#d6e0f5}
+/* video + texto */
+.dupla{display:grid;grid-template-columns:1fr 1.2fr;gap:56px;align-items:center}
+.vid{border-radius:18px;overflow:hidden;background:#000;box-shadow:0 20px 50px rgba(7,31,77,.25);aspect-ratio:9/16;max-height:640px}
+.vid video{width:100%;height:100%;object-fit:cover}
+.lista{list-style:none;display:grid;gap:16px;margin:22px 0 30px}
+.lista li{padding-left:34px;position:relative}
+.lista li:before{content:"";position:absolute;left:0;top:3px;width:22px;height:22px;border-radius:50%;background:var(--azul-claro) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath fill='%230b3a8c' d='M9 16.2 4.8 12l-1.4 1.4L9 19 21 7l-1.4-1.4z'/%3E%3C/svg%3E") center/14px no-repeat}
+.lista b{display:block}
+.lista span{color:var(--cinza);font-size:15px}
+/* modelos */
+.cinza{background:#f4f6fa}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:36px}
+.card{background:#fff;border:1px solid var(--borda);border-radius:16px;overflow:hidden;display:flex;flex-direction:column}
+.card img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.card .in{padding:22px;display:flex;flex-direction:column;flex:1}
+.tag{display:inline-block;background:var(--azul-claro);color:var(--azul);font-size:12px;font-weight:700;padding:4px 10px;border-radius:20px;margin-bottom:10px;align-self:flex-start}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{color:var(--cinza);font-size:15px;margin-bottom:14px}
+.card dl{display:grid;grid-template-columns:auto 1fr;gap:6px 14px;font-size:14px;border-top:1px solid var(--borda);padding-top:14px;margin-bottom:14px}
+.card dt{color:var(--cinza)}
+.card dd{font-weight:600}
+.card .seg{font-size:13px;color:var(--cinza);margin-top:auto}
+.card .seg b{color:var(--texto)}
+.comum{margin-top:28px;display:grid;grid-template-columns:repeat(3,1fr);gap:20px;font-size:15px}
+.comum div{background:#fff;border-left:4px solid var(--azul);padding:16px 18px;border-radius:6px}
+/* processo */
+.passos{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:36px}
+.passo{border-radius:16px;overflow:hidden;background:#fff;border:1px solid var(--borda)}
+.passo .m{aspect-ratio:3/4;background:#000}
+.passo .m video,.passo .m img{width:100%;height:100%;object-fit:cover}
+.passo .t{padding:18px}
+.passo .n{font-size:13px;font-weight:800;color:var(--azul)}
+.passo h3{font-size:17px;margin:4px 0 6px}
+.passo p{font-size:14px;color:var(--cinza)}
+/* software */
+.soft{background:var(--azul-esc);color:#fff}
+.soft .lead{color:#c9d5ef}
+.soft .kicker{color:var(--amarelo)}
+.soft img{border-radius:14px;box-shadow:0 20px 50px rgba(0,0,0,.4)}
+.soft .lista span{color:#c9d5ef}
+.soft .lista li:before{background-color:#fff}
+/* como funciona */
+.etapas{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin-top:32px;counter-reset:e}
+.etapa{padding:26px;border:1px solid var(--borda);border-radius:14px;counter-increment:e}
+.etapa:before{content:counter(e,decimal-leading-zero);font-size:34px;font-weight:800;color:var(--azul)}
+.etapa h3{font-size:18px;margin:6px 0}
+.etapa p{color:var(--cinza);font-size:15px}
+.centro{text-align:center}
+.centro .lead{margin:0 auto}
+/* faq */
+.faq{max-width:820px;margin:30px auto 0}
+details{border-bottom:1px solid var(--borda);padding:18px 0}
+summary{font-weight:700;font-size:17px;cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:20px}
+summary:after{content:"+";font-size:24px;color:var(--azul);line-height:1}
+details[open] summary:after{content:"–"}
+details p{color:var(--cinza);margin-top:10px}
+/* final */
+.final{position:relative;color:#fff;text-align:center;background:var(--azul-esc)}
+.final:before{content:"";position:absolute;inset:0;background:url(assets/balanca-pronta.jpg) center/cover;opacity:.28}
+.final .wrap{position:relative}
+.final .lead{color:#d6e0f5;margin:0 auto 30px}
+.final .acoes{display:flex;gap:16px;justify-content:center;flex-wrap:wrap}
+.final .aviso{font-size:13px;color:#b9c6e3;margin-top:26px;max-width:620px;margin-inline:auto}
+footer{background:#050f26;color:#8d9ab8;font-size:13px;padding:26px 0}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+.flutua{position:fixed;right:18px;bottom:18px;z-index:20;width:62px;height:62px;border-radius:50%;background:var(--verde);display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.25)}
+.flutua svg{width:32px;height:32px;fill:#fff}
+@media(max-width:900px){
+ section{padding:56px 0}
+ .faixa .wrap{grid-template-columns:repeat(2,1fr)}
+ .dupla{grid-template-columns:1fr;gap:32px}
+ .dupla .vid{max-width:340px;margin:0 auto}
+ .cards,.comum,.etapas{grid-template-columns:1fr}
+ .passos{grid-template-columns:repeat(2,1fr)}
+ .hero{min-height:auto}
+ .hero:after{background:linear-gradient(180deg,rgba(7,31,77,.75),rgba(7,31,77,.95))}
+ .tel{display:none}
+}
+</style>
+</head>
+<body>
+
+<!-- PENDENTE: confirmar número de WhatsApp de vendas (página atual: 5551985719230 / site novo: 5551985033813) -->
+<header><div class="wrap">
+  <div class="logo">SOLU<span>TECH</span><small>SOLUÇÕES EM BALANÇAS</small></div>
+  <a class="tel" href="tel:+555131130330">(51) 3113-0330</a>
+</div></header>
+
+<section class="hero">
+  <div class="wrap">
+    <div class="kicker">Balança rodoviária · Direto da fábrica</div>
+    <h1>Balança rodoviária <em>direto da fábrica</em>, entregue pronta para pesar.</h1>
+    <p class="lead">Projeto, fabricação, instalação, calibração e software em um só fornecedor. Faça sua cotação com análise técnica do seu pátio, sem compromisso.</p>
+    <ul>
+      <li>12 anos de garantia na estrutura</li>
+      <li>Chave na mão: da base à liberação para operar</li>
+      <li>Software de pesagem incluído</li>
+    </ul>
+    <a class="btn js-wa" href="#"><svg viewBox="0 0 24 24"><path d="M17.5 14.4c-.3-.1-1.8-.9-2-1-.3-.1-.5-.1-.7.1-.2.3-.8 1-.9 1.2-.2.2-.3.2-.6.1-.3-.1-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.4-.5.3-.5c.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.8.4-.3.3-1 1-1 2.5s1.1 2.9 1.2 3.1c.1.2 2.1 3.2 5.1 4.5 2.5 1 3 .8 3.6.7.6-.1 1.8-.7 2-1.4.3-.7.3-1.3.2-1.4-.1-.1-.3-.2-.6-.3zM12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Faça sua cotação no WhatsApp</a>
+    <p class="nota">Atendemos RS, SC e PR · Unidades em Cachoeirinha, Canguçu e Bento Gonçalves</p>
+  </div>
+</section>
+
+<div class="faixa"><div class="wrap">
+  <div><b>12 anos</b><span>de garantia na estrutura</span></div>
+  <div><b>3 anos</b><span>de garantia no eletrônico</span></div>
+  <div><b>Chave na mão</b><span>instalação, calibração e laudo</span></div>
+  <div><b>Software</b><span>de pesagem incluído</span></div>
+</div></div>
+
+<section>
+  <div class="wrap dupla">
+    <div class="vid"><video src="assets/garantia.mp4" poster="assets/garantia.jpg" controls playsinline preload="none"></video></div>
+    <div>
+      <div class="kicker">Por que direto da fábrica</div>
+      <h2>Quem fabrica a sua balança é quem responde por ela.</h2>
+      <p class="lead">Comprando direto da Solutech, você negocia sem intermediário e tem uma única empresa responsável do projeto ao pós-venda.</p>
+      <ul class="lista">
+        <li><b>12 anos de garantia na estrutura e 3 anos no eletrônico</b><span>Uma garantia que só quem confia na própria fabricação oferece.</span></li>
+        <li><b>Estrutura robusta, com vigas de perfil pesado</b><span>Dimensionada para tráfego intenso de caminhões carregados.</span></li>
+        <li><b>Assistência própria, 24 horas</b><span>Frota própria, laboratório de eletrônica e peças multimarcas.</span></li>
+      </ul>
+      <a class="btn js-wa" href="#"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Quero uma cotação</a>
+    </div>
+  </div>
+</section>
+
+<section class="cinza" id="modelos">
+  <div class="wrap">
+    <div class="kicker">Modelos</div>
+    <h2>Três construções. Uma escolha certa para o seu pátio.</h2>
+    <p class="lead">O modelo ideal depende do solo, do volume de tráfego e do prazo de obra. Nossa equipe avalia o seu pátio antes de indicar. Balanças novas e seminovas.</p>
+    <div class="cards">
+      <article class="card">
+        <img src="https://solutech-site.pages.dev/assets/img/rod_convencional.jpg" alt="Balança rodoviária convencional em concreto" loading="lazy">
+        <div class="in">
+          <span class="tag">Máxima durabilidade</span>
+          <h3>Convencional em concreto</h3>
+          <p>A construção mais robusta, para tráfego pesado e contínuo e a maior vida útil do equipamento.</p>
+          <dl><dt>Estrutura</dt><dd>Concreto armado</dd><dt>Instalação</dt><dd>Fosso ou sobre o solo</dd><dt>Tráfego</dt><dd>Intenso e contínuo</dd><dt>Obra civil</dt><dd>De maior porte</dd><dt>Vida útil</dt><dd>A mais longa</dd></dl>
+          <p class="seg"><b>Ideal para:</b> cooperativas e cerealistas, frigoríficos, siderurgia, aterros.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://solutech-site.pages.dev/assets/img/rod_misto.jpg" alt="Balança rodoviária mista aço e concreto" loading="lazy">
+        <div class="in">
+          <span class="tag">Melhor equilíbrio</span>
+          <h3>Mista: aço e concreto</h3>
+          <p>Vigas de aço com tabuleiro de concreto, em módulos. O meio-termo entre custo, prazo de obra e resistência.</p>
+          <dl><dt>Estrutura</dt><dd>Vigas de aço + concreto</dd><dt>Instalação</dt><dd>Sobre o solo ou semiembutida</dd><dt>Tráfego</dt><dd>Médio a intenso</dd><dt>Obra civil</dt><dd>Intermediária</dd><dt>Montagem</dt><dd>Modular</dd></dl>
+          <p class="seg"><b>Ideal para:</b> indústria e logística, mineração, recebimento de grãos, transportadoras.</p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="https://solutech-site.pages.dev/assets/img/rod_metal.jpg" alt="Balança rodoviária metálica" loading="lazy">
+        <div class="in">
+          <span class="tag">Instalação rápida</span>
+          <h3>Metálica</h3>
+          <p>Aço estrutural sobre o solo, com rampas. Menos obra civil, montagem mais rápida e pode ser transferida.</p>
+          <dl><dt>Estrutura</dt><dd>Aço estrutural</dd><dt>Instalação</dt><dd>Sobre o solo, com rampas</dd><dt>Tráfego</dt><dd>Médio</dd><dt>Obra civil</dt><dd>Mínima</dd><dt>Remanejamento</dt><dd>Sim</dd></dl>
+          <p class="seg"><b>Ideal para:</b> obras e canteiros, operações temporárias, pátios de expedição.</p>
+        </div>
+      </article>
+    </div>
+    <div class="comum">
+      <div><b>Capacidade e comprimento</b><br>Dimensionados em projeto, conforme o veículo e o volume da sua operação.</div>
+      <div><b>Células de carga e indicador</b><br>Especificados conforme o ambiente e a aplicação.</div>
+      <div><b>Entrega completa</b><br>Instalação, calibração com pesos-padrão e laudo técnico.</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="kicker">Chave na mão</div>
+    <h2>Da base de concreto ao primeiro caminhão pesado.</h2>
+    <p class="lead">Você acompanha cada etapa. Imagens reais de obras da Solutech.</p>
+    <div class="passos">
+      <div class="passo"><div class="m"><video src="assets/montagem.mp4" poster="assets/montagem.jpg" controls muted playsinline preload="none"></video></div><div class="t"><div class="n">ETAPA 1</div><h3>Montagem no local</h3><p>Equipe e guindaste próprios posicionam a estrutura sobre a base.</p></div></div>
+      <div class="passo"><div class="m"><video src="assets/detalhe.mp4" poster="assets/detalhe.jpg" controls muted playsinline preload="none"></video></div><div class="t"><div class="n">ETAPA 2</div><h3>Acabamento de fábrica</h3><p>Apoios, células de carga e chapas parafusadas com precisão.</p></div></div>
+      <div class="passo"><div class="m"><video src="assets/calibracao.mp4" poster="assets/calibracao.jpg" controls muted playsinline preload="none"></video></div><div class="t"><div class="n">ETAPA 3</div><h3>Calibração com pesos-padrão</h3><p>Unidade móvel de calibração leva as massas até o seu pátio.</p></div></div>
+      <div class="passo"><div class="m"><img src="assets/balanca-pronta.jpg" alt="Balança rodoviária Solutech instalada" loading="lazy"></div><div class="t"><div class="n">ETAPA 4</div><h3>Pronta para operar</h3><p>Laudo técnico, sinalização e liberação para pesagem.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section class="cinza">
+  <div class="wrap dupla">
+    <div class="vid"><video src="assets/obra.mp4" poster="assets/obra.jpg" controls playsinline preload="none"></video></div>
+    <div>
+      <div class="kicker">Obra real · Armazém de grãos</div>
+      <h2>Mais uma balança Solutech sendo instalada.</h2>
+      <p class="lead">Do recebimento de grãos à expedição: a balança certa reduz filas, evita perdas e garante a confiança de cada pesagem.</p>
+      <ul class="lista">
+        <li><b>Atendemos agro, indústria, logística e mineração</b><span>Operações de grande porte, com fluxo contínuo de caminhões.</span></li>
+        <li><b>Também ampliamos e substituímos balanças</b><span>Aumente o comprimento da plataforma para veículos maiores.</span></li>
+      </ul>
+      <a class="btn js-wa" href="#"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Pedir análise técnica</a>
+    </div>
+  </div>
+</section>
+
+<section class="soft">
+  <div class="wrap dupla" style="grid-template-columns:1.1fr 1fr">
+    <div>
+      <div class="kicker">Software incluído</div>
+      <h2>Pesagem sem digitação manual.</h2>
+      <p class="lead">Software 100% nacional, com suporte próprio. O peso é lido direto da balança.</p>
+      <ul class="lista">
+        <li><b>Módulo Agrícola</b><span>Tabela de umidade, conversão de toneladas para sacas, descontos e cálculo de preço.</span></li>
+        <li><b>Módulo Extração Mineral</b><span>Tara por veículo, conversão para m³ e preço na pesagem.</span></li>
+        <li><b>Controles e relatórios</b><span>Histórico completo de cada pesagem para a sua gestão.</span></li>
+      </ul>
+    </div>
+    <img src="https://solutech-site.pages.dev/assets/img/capa_software-1.jpg" alt="Tela do software de pesagem rodoviária Solutech" loading="lazy">
+  </div>
+</section>
+
+<section>
+  <div class="wrap centro">
+    <div class="kicker">Como funciona</div>
+    <h2>Sua cotação em 3 passos.</h2>
+    <p class="lead">Não precisa ter o projeto pronto. Nossa equipe orienta o levantamento.</p>
+    <div class="etapas" style="text-align:left">
+      <div class="etapa"><h3>Conte sobre sua operação</h3><p>Tipo de carga, cidade e se é instalação nova ou substituição.</p></div>
+      <div class="etapa"><h3>Análise técnica</h3><p>Avaliamos veículos, solo, espaço e fluxo para indicar modelo e capacidade.</p></div>
+      <div class="etapa"><h3>Proposta direto da fábrica</h3><p>Proposta técnica e comercial com tudo o que está incluído.</p></div>
+    </div>
+    <p style="margin-top:34px"><a class="btn js-wa" href="#"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Começar minha cotação</a></p>
+  </div>
+</section>
+
+<section class="cinza">
+  <div class="wrap">
+    <div class="centro"><div class="kicker">Dúvidas</div><h2>Antes de pedir sua cotação.</h2></div>
+    <div class="faq">
+      <details><summary>Preciso saber a capacidade para pedir orçamento?</summary><p>Não. Informe os tipos de veículos e cargas da sua operação. Nossa equipe dimensiona capacidade e comprimento em projeto.</p></details>
+      <details><summary>Qual modelo é melhor: concreto, misto ou metálico?</summary><p>Depende do solo, do volume de tráfego e do prazo de obra. Concreto para tráfego intenso e maior vida útil; misto para equilíbrio entre custo e prazo; metálico para obra mínima e instalação rápida.</p></details>
+      <details><summary>O que significa "chave na mão"?</summary><p>Cuidamos do projeto, fabricação, montagem, calibração com pesos-padrão e laudo técnico. Você recebe a balança pronta para operar, com software incluído.</p></details>
+      <details><summary>Qual é a garantia?</summary><p>12 anos de garantia na estrutura e 3 anos na parte eletrônica.</p></details>
+      <details><summary>A proposta inclui a obra civil?</summary><p>Os itens incluídos são definidos na proposta. Fundações e acessos variam conforme o local e o projeto, e avaliamos tudo na análise técnica.</p></details>
+      <details><summary>Posso substituir uma balança existente?</summary><p>Sim. Envie fotos, medidas e a identificação do equipamento atual para agilizar a análise.</p></details>
+      <details><summary>Quais regiões vocês atendem?</summary><p>Todo o Rio Grande do Sul, a partir das unidades de Cachoeirinha, Canguçu e Bento Gonçalves. Santa Catarina e Paraná sob consulta.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final">
+  <div class="wrap">
+    <div class="kicker" style="color:var(--amarelo)">Faça sua cotação</div>
+    <h2>Balança rodoviária direto da fábrica, com análise técnica do seu pátio.</h2>
+    <p class="lead">Fale com um especialista agora. A conversa abre no WhatsApp com a mensagem pronta.</p>
+    <div class="acoes">
+      <a class="btn js-wa" href="#"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg>Solicitar cotação</a>
+      <a class="btn sec" href="tel:+555131130330">Ligar: (51) 3113-0330</a>
+    </div>
+    <p class="aviso">Atendemos operações industriais, agro, logística e de grande porte. Não trabalhamos com balanças de balcão para comércio.</p>
+  </div>
+</section>
+
+<footer><div class="wrap">
+  <span>© 2026 Solutech Balanças · Cachoeirinha · Canguçu · Bento Gonçalves</span>
+  <a href="https://solutechbalancas.com.br/politica-de-privacidade">Política de privacidade</a>
+</div></footer>
+
+<a class="flutua js-wa" href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2z"/></svg></a>
+
+<script>
+// PENDENTE: confirmar número de vendas
+var WA='5551985719230';
+var msg='Olá! Vim pelo site e quero uma cotação de balança rodoviária.\nTipo de operação (grãos, indústria, logística, mineração...):\nNova instalação ou substituição:\nCidade/UF:';
+document.querySelectorAll('.js-wa').forEach(function(a){a.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);a.target='_blank';a.rel='noopener'});
+</script>
+</body>
+</html>
